@@ -22,6 +22,7 @@ import AboutUs from "../pages/Main/Settings/AboutUs";
 import EditAboutUs from "../pages/Main/Settings/EditAboutUs";
 
 export const dashboardItems = [
+  
   {
     name: "Dashboard",
     path: "/",
